@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**fornazari-dot/fornazari-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Oi eu sou o Fornazari
+Aluno o 2° em técnico em Desenvvolvimenoto De Sistemas
+# conhecimentos
+- C
+- C++
+- C#
+- Java script
+- Java
+- Html
+- css
