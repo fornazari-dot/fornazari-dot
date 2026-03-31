@@ -1,5 +1,5 @@
 # Oi eu sou o Fornazari
-Aluno o 2° em técnico em Desenvvolvimenoto De Sistemas
+Aluno o 2° em técnico em Desenvolvimenoto De Sistemas
 # conhecimentos
 - C
 - C++
